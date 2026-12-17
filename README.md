@@ -20,7 +20,7 @@ A practical blueprint for running multiple high-context workflows (independent c
   * Maintain lightweight memory hygiene to guard against context drift.
   * Design for decision intelligence rather than zero-touch automation.
 
-📄 *View the 1-page case study:*
+📄 *View the 1-page case study:* https://drive.google.com/file/d/1Xgxfg0VwvHGPLA07p0LY9FnDWWQt5Utt/view?usp=drive_link
 
 ---
 
@@ -35,7 +35,7 @@ An executive framework for transforming fragmented, reactive churn management in
   3. **Cross-Functional Playbooks (RACI):** Clear ownership across Sales, Customer Success, Product, and Finance to replace ad-hoc firefighting.
 * **Timeline Structure:** Standardized `T–180` (Risk Audit) → `T–90` (Commercial & Value Alignment) → `T–30` (Close & Forecast Lock) milestones.
 
-📄 *View the 1-page framework:*
+📄 *View the 1-page framework:* https://drive.google.com/file/d/1Xgxfg0VwvHGPLA07p0LY9FnDWWQt5Utt/view?usp=drive_link
 *(Anonymized framework synthesized from 10+ years of enterprise data, analytics, and strategy engagements; contains no proprietary data.)*
 
 ---
