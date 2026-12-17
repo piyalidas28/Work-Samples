@@ -20,7 +20,7 @@ A practical blueprint for running multiple high-context workflows (independent c
   * Maintain lightweight memory hygiene to guard against context drift.
   * Design for decision intelligence rather than zero-touch automation.
 
-📄 *View the 1-page case study:* https://drive.google.com/file/d/1Xgxfg0VwvHGPLA07p0LY9FnDWWQt5Utt/view?usp=drive_link
+📄 *View the 1-page case study:* https://drive.google.com/file/d/17sGzvCumpGCjk39S237zDPdROb_8uly3/view?usp=drive_link
 
 ---
 
