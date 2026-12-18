@@ -18,7 +18,7 @@ A practical blueprint for running multiple high-context workflows (independent c
 - Maintain lightweight memory hygiene to guard against context drift.
 - Design for decision intelligence rather than zero-touch automation.
 
-📄 View the 1-page case study: `[Designing-a-Human-in-the-Loop-AI-Operating-System.pdf]([url](https://github.com/piyalidas28/Work-Samples/blob/main/Designing-a-Human-in-the-Loop-AI-Operating-System.pdf))`
+📄 View the 1-page case study: `[Designing-a-Human-in-the-Loop-AI-Operating-System.pdf]'([url](https://github.com/piyalidas28/Work-Samples/blob/main/Designing-a-Human-in-the-Loop-AI-Operating-System.pdf))
 
 ---
 
